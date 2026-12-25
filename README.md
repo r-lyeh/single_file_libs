@@ -112,7 +112,8 @@ Single-header C files with clause-less licenses are highlighted.
 *2d*      |[RFont](https://github.com/ColleagueRiley/RFont)                                                                      (1   C, ZLIB)          |Simple-to-use lightweight single header modular font rendering library
 *2d*      |[RGL](https://github.com/ColleagueRiley/RGL)                                                                          (1   C, ZLIB)          |Simple ultra-lightweight OpenGL version abstraction based on RLGL (pipeline system)
 *2d*      |[Scalable-font2](https://gitlab.com/bztsrc/scalable-font2)                                                            (1   C, MIT)           |Scalable Font renderer + specification
-*2d*      |[Si_normalmap](https://github.com/Sir-Irk/si_normalmap)                                                             **(1   C, PD)**          |**Image to Normal Map generator**
+*2d*      |[Si_normalmap](https://github.com/Sir-Irk/si_normalmap)                                                               (1   C, MIT)           |Image to Normal Map generator
+*2d*      |[Si_ssbump](https://github.com/Sir-Irk/si_ssbump)                                                                     (1   C, MIT)           |Height map to self-shadowing bump map (SSBUMP) baker
 *2d*      |[Tigr](https://github.com/erkkah/tigr)                                                                                (2   C, PD)            |Windowing, text and graphics for Windows, Linux and macOS
 *2d*      |[Wfc](https://github.com/krychu/wfc)                                                                                  (1   C, MIT)           |Generate image locally similar to the input image using WFC algorithm
 *3d*      |[Debug-draw](https://github.com/glampert/debug-draw)                                                                  (1 C++, PD)            |API-agnostic immediate-mode debug rendering
