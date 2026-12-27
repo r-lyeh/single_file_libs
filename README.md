@@ -147,6 +147,7 @@ Single-header C files with clause-less licenses are highlighted.
 *audio*   |[Aw_ima.h](https://github.com/afterwise/aw-ima/blob/master/aw-ima.h)                                                  (1   C, MIT)           |IMA-ADPCM audio decoder
 *audio*   |[Btac1c](https://github.com/cr88192/bgbtech_misc/blob/master/mini/btac1c_mini0.h)                                     (1   C, MIT)           |MS-IMA_ADPCM variant
 *audio*   |[Chibi-xmplay](https://github.com/reduz/chibi-xmplay)                                                                 (2   C, BSD3)          |XM module playback library
+*audio*   |[Chroma_adaa_clipper.hpp](https://github.com/haidood/chroma-dsp-headers/blob/main/include/chroma_dsp/adaa_clipper.hpp)           (1 C++, MIT)            |1st/2nd-order ADAA tanh and cubic audio soft clippers (from chroma-dsp-headers)
 *audio*   |[clownresampler](https://github.com/Clownacy/clownresampler)                                                        **(1   C, BSD0)**        |**Audio resampling**
 *audio*   |[Miniaac](https://buffering.party/software/miniaac/)                                                                **(1   C, BSD0)**        |**AAC-LC decoder with a push-style API**
 *audio*   |[Miniaudio](https://github.com/mackron/miniaudio)                                                                     (2   C, PD)            |Audio playback and capture library
