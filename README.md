@@ -164,7 +164,7 @@ Single-header C files with clause-less licenses are highlighted.
 *bench*   |[Ubench.h](https://github.com/sheredom/ubench.h)                                                                    **(1   C, PD)**          |**Microbenchmarking**
 *c*       |[Errnoname](https://github.com/mentalisttraceur/errnoname)                                                            (2   C, BSD0)          |Extended errno messages
 *c*       |[Minicoro](https://github.com/edubart/minicoro/)                                                                    **(1   C, PD-0MIT)**     |**Stackful cross-platform coroutine library**
-*c*       |[Stb_sprintf](https://github.com/nothings/stb/blob/master/stb_sprintf.h)                                            **(1   C, PD)**          |**Fast sprintf, snprintf for C/C++**
+*c*       |[Stb_sprintf](https://github.com/nothings/stb_sprintf/blob/main/stb_sprintf.h)                                      **(1   C, PD)**          |**Fast sprintf, snprintf for C/C++**
 *cpp*     |[Filesystem](https://github.com/gulrak/filesystem)                                                                    (1 C++, MIT)           |Implementation of std::filesystem
 *cpp*     |[Outcome](https://github.com/ned14/outcome/tree/develop/single-header)                                                (1 C++, APACHE2-BOOST) |Outcome and result C++ containers
 *crypt*   |[Ggentropy](https://github.com/mikejsavage/ggentropy)                                                                 (2 C++, ISC)           |Cross platform entropy library
@@ -243,7 +243,7 @@ Single-header C files with clause-less licenses are highlighted.
 *image*   |[Framepacker](https://github.com/paladin-t/framepacker)                                                               (1 C++, MIT)           |Texture bin packing algorithm
 *image*   |[Jo_sift](https://www.jonolick.com/home/scale-invariant-feature-transform-sift-single-file-library)                 **(1   C, PD)**          |**Image feature detection and matching**
 *image*   |[Stb_image](https://github.com/nothings/stb/blob/master/stb_image.h)                                                **(1   C, PD)**          |**Image loading/decoding from file/memory: JPG, PNG, TGA, BMP, PSD, GIF, HDR, PIC**
-*image*   |[Stb_image_resize](https://github.com/nothings/stb/blob/master/stb_image_resize2.h)                                 **(1   C, PD)**          |**Resize images larger/smaller with good quality**
+*image*   |[Stb_image_resize](https://github.com/nothings/stb_image_resize/blob/main/stb_image_resize2.h)                       **(1   C, PD)**          |**Resize images larger/smaller with good quality**
 *image*   |[Stb_image_write](https://github.com/nothings/stb/blob/master/stb_image_write.h)                                    **(1   C, PD)**          |**Image writing to disk: PNG, TGA, BMP**
 *image*   |[Stb_perlin](https://github.com/nothings/stb/blob/master/stb_perlin.h)                                              **(1   C, PD)**          |**Perlin's revised simplex noise w/ different seeds**
 *image*   |[Stb_rect_pack](https://github.com/nothings/stb/blob/master/stb_rect_pack.h)                                        **(1   C, PD)**          |**Simple 2D rectangle packer with decent quality**
