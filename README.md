@@ -300,6 +300,7 @@ Single-header C files with clause-less licenses are highlighted.
 *math*    |[Dvector](https://github.com/BareRose/dvector)                                                                      **(1   C, PD)**          |**2D/3D vector/quaternion/matrix math library**
 *math*    |[Fft](https://github.com/wareya/fft)                                                                                  (1 C++, PD)            |Fast Fourier Transform 
 *math*    |[HMM Toolkit](https://github.com/gerbenvoshol/Hidden-Markov-Model-Toolkit)                                            (1   C, GPL2)          |Discrete and continuous Hidden Markov Models (DHMM, CHMM)
+*math*    |[Home_project_calculators.hpp](https://github.com/instabids/home-project-calculators-cpp)                               (1 C++, MIT)           |36 residential trade geometry & sizing calculators + OHQS v1.8.0 validators (C++20)
 *math*    |[Jc_voronoi](https://github.com/JCash/voronoi)                                                                        (1   C, MIT)           |Find voronoi regions on float/double data
 *math*    |[Linmath.h](https://github.com/datenwolf/linmath.h)                                                                 **(1   C, WTFPL2)**      |**Vector library**
 *math*    |[M_math.h](https://github.com/anael-seghezzi/Maratis-Tiny-C-library/blob/master/include/m_math.h)                     (1   C, ZLIB)          |Math with C/OpenCL portability
